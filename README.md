@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BR_Creator&style=flat-square&color=6366f1&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=BRlayer&style=flat-square&color=6366f1&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -60,13 +60,13 @@
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BR_Creator&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BRlayer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BR_Creator&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BRlayer&layout=compact&theme=tokyonight&hide_border=true" />
 
   <br><br>
 
-  <img width="65%" src="https://streak-stats.demolab.com?user=BR_Creator&theme=tokyonight&hide_border=true" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=BRlayer&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -78,13 +78,17 @@
 
 <div align="center">
 
-  <a href="https://github.com/BR_Creator?tab=repositories">
+  <a href="https://github.com/BRlayer/Brasic">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BRlayer&repo=Brasic&theme=tokyonight&hide_border=true" />
+  </a>
+
+  <br>
+
+  <a href="https://github.com/BRlayer?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My_Repositories-6366f1?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
 </div>
-
----
 
 <!-- CONTRIBUTION ACTIVITY -->
 
